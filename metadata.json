@@ -1,0 +1,5 @@
+{
+  "name": "Sheet Workspace",
+  "description": "A spreadsheet workspace for checking data quality, analyzing files, and reviewing proposed edits.",
+  "requestFramePermissions": []
+}

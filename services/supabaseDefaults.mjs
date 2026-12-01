@@ -1,0 +1,2 @@
+export const publicSupabaseUrl = 'https://ciebdpcfchohmxadoiov.supabase.co';
+export const publicSupabaseKey = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImNpZWJkcGNmY2hvaG14YWRvaW92Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzA5MDAyNzEsImV4cCI6MjA4NjQ3NjI3MX0.FmXxcPonuCbUqNdgvh0V_9VSD-UyMX0Hhhqo1nsd7rs';
